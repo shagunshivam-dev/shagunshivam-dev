@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17191B"/>
+      <stop offset="1" stop-color="#292C30"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#D0B27A"/>
+      <stop offset="1" stop-color="#927344"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#C6B99E" stroke-opacity=".055"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#grid)"/>
+
+  <path d="M0 270H1280" stroke="#B89A62" stroke-opacity=".35"/>
+  <path d="M64 48V272" stroke="#B89A62" stroke-opacity=".35"/>
+
+  <g stroke="url(#brass)" stroke-width="1.4" opacity=".8">
+    <circle cx="1080" cy="155" r="105"/>
+    <circle cx="1080" cy="155" r="83" stroke-dasharray="3 8"/>
+    <circle cx="1080" cy="155" r="57"/>
+    <circle cx="1080" cy="155" r="13"/>
+    <path d="M1080 37V273M962 155H1198"/>
+    <path d="M997 72L1163 238M1163 72L997 238" opacity=".55"/>
+    <path d="M1080 50V68M1080 242V260M975 155H993M1167 155H1185"/>
+  </g>
+
+  <g fill="#B89A62">
+    <circle cx="1080" cy="50" r="3"/>
+    <circle cx="1185" cy="155" r="3"/>
+    <circle cx="1080" cy="260" r="3"/>
+    <circle cx="975" cy="155" r="3"/>
+  </g>
+
+  <g fill="#E8E2D6">
+    <text x="96" y="112" font-family="Georgia, serif" font-size="18" letter-spacing="5" fill="#B89A62">ENGINEERING / INTELLIGENCE / SYSTEMS</text>
+    <text x="92" y="177" font-family="Georgia, serif" font-size="56" letter-spacing="1">Shagun Shivam</text>
+    <text x="96" y="215" font-family="Arial, sans-serif" font-size="16" letter-spacing="3" fill="#B8B2A7">SOFTWARE ENGINEER</text>
+  </g>
+
+  <g stroke="#B89A62" stroke-width="1">
+    <path d="M96 239H370"/>
+    <path d="M96 235V243M370 235V243"/>
+  </g>
+
+  <text x="96" y="288" font-family="Arial, sans-serif" font-size="11" letter-spacing="2.5" fill="#A7A196">AI &amp; MACHINE LEARNING  ·  BACKEND ENGINEERING  ·  AUTONOMOUS SYSTEMS</text>
+  <text x="1215" y="288" text-anchor="end" font-family="Arial, sans-serif" font-size="10" letter-spacing="2" fill="#B89A62">01 / PROFILE</text>
+</svg>
